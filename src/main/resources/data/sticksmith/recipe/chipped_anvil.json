@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " #",
+    "| "
+  ],
+  "key": {
+    "|": {
+      "item": "minecraft:stick"
+    },
+    "#": {
+      "item": "minecraft:chipped_anvil"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "sticksmith:chipped_anvil"
+  }
+}

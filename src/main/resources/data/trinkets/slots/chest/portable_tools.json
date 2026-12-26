@@ -1,0 +1,5 @@
+{
+	"icon": "sticksmith:gui/slots/portable_tools",
+	"order": -1024,
+	"validator_predicates": ["trinkets:tag"]
+}

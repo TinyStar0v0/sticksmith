@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "supported_formats": {
+      "min_inclusive": 0,
+      "max_inclusive": 999
+    },
+    "description": "Portable chest recipes, added only when Iron Chests is installed"
+  }
+}

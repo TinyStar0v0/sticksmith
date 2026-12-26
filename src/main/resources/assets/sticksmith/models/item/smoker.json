@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sticksmith:item/smoker_idle"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "sticksmith:working": 1.0
+      },
+      "model": "sticksmith:item/smoker_working"
+    }
+  ]
+}

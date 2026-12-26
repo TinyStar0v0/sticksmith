@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "sticksmith:crafting_table",
+    "sticksmith:loom",
+    "sticksmith:grindstone",
+    "sticksmith:cartography_table",
+    "sticksmith:stonecutter",
+    "sticksmith:smithing_table",
+    "sticksmith:anvil",
+    "sticksmith:chipped_anvil",
+    "sticksmith:damaged_anvil",
+    "sticksmith:brewing_stand",
+    "sticksmith:furnace",
+    "sticksmith:blast_furnace",
+    "sticksmith:smoker"
+  ]
+}

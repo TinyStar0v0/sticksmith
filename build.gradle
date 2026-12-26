@@ -1,0 +1,79 @@
+plugins {
+	id 'fabric-loom' version "${loom_version}"
+}
+
+repositories {
+	// Trinkets and other mods for compile/runtime via the Modrinth maven mirror
+	maven {
+		name = 'Modrinth'
+		url = 'https://api.modrinth.com/maven'
+	}
+	maven { url = 'https://maven.wispforest.io/releases' }
+	maven { url = 'https://maven.su5ed.dev/releases' }
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	// Optional integrations - not required at runtime
+	modCompileOnly "maven.modrinth:trinkets:${project.trinkets_version}"
+	modLocalRuntime "maven.modrinth:trinkets:${project.trinkets_version}"
+	modCompileOnly "io.wispforest:accessories-fabric:${project.accessories_version}"
+	modLocalRuntime "io.wispforest:accessories-fabric:${project.accessories_version}"
+	// AvaritiaNeo (无尽贪婪Neo) - soft compatibility target. Fabric build for 1.21.1, CC0-1.0 assets.
+	// Not mirrored on the Modrinth maven, so it is vendored under libs/ like the Trinkets deps.
+	modCompileOnly files('libs/AvaritiaNeo-Fabric-1.21.1-1.1.7.jar')
+	modLocalRuntime files('libs/AvaritiaNeo-Fabric-1.21.1-1.1.7.jar')
+	// Trinkets' transitive deps (extracted from its META-INF/jars) - needed for dev run + compile.
+	modLocalRuntime files('libs/cardinal-components-base-6.1.0.jar', 'libs/cardinal-components-entity-6.1.0.jar')
+	compileOnly files('libs/cardinal-components-base-6.1.0.jar')
+	compileOnly files('libs/cardinal-components-entity-6.1.0.jar')
+}
+
+loom {
+	accessWidenerPath = file("src/main/resources/sticksmith.accesswidener")
+}
+
+base {
+	archivesName = project.archives_base_name
+}
+
+version = project.mod_version
+group = project.maven_group
+
+processResources {
+	inputs.property "version", project.version
+	inputs.property "mod_id", project.mod_id
+	inputs.property "mod_name", project.mod_name
+	inputs.property "minecraft_version", project.minecraft_version
+	inputs.property "loader_version", project.loader_version
+
+	filesMatching("fabric.mod.json") {
+		expand([
+			"version"           : project.version,
+			"mod_id"            : project.mod_id,
+			"mod_name"          : project.mod_name,
+			"minecraft_version" : project.minecraft_version,
+			"loader_version"    : project.loader_version,
+		])
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 21
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_21
+	targetCompatibility = JavaVersion.VERSION_21
+}
+
+jar {
+	from("LICENSE") {
+		rename { "${it}_${project.base.archivesName.get()}" }
+	}
+}

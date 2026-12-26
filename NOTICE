@@ -1,0 +1,34 @@
+NOTICE
+======
+
+Sticksmith (formerly published as "Crafting on a Stick: Fabric")
+Copyright (C) 2026 TinyStar0v0
+
+This project began as an UNOFFICIAL Fabric port of "Crafting on a Stick"
+(original mod by OfekN_, https://github.com/OfekN-mods/crafting-on-a-stick),
+licensed under the GNU General Public License version 3.0 or later (GPL-3.0-or-later).
+It has since grown well beyond that scope; the original attribution above still applies.
+
+Port status:
+- Design, architecture and a substantial portion of the logic of the seven
+  portable stations (crafting table, loom, grindstone, cartography table,
+  stonecutter, smithing table, anvil variants) derive from the original work.
+- Item textures for those stations are reproduced from the original work, which
+  is why this project is distributed under the same GPL-3.0-or-later terms.
+  Textures added by this project (portable chests, furnaces, brewing stand,
+  grabber, trash can) are drawn in the same style.
+- The mod icon and the GUI slot icon are original work by TinyStar0v0.
+- The portable brewing stand ("酿造台") is an addition of this port and has
+  no counterpart in the original mod.
+
+Third-party assets used here:
+- Iron Chests by anner, https://modrinth.com/mod/iron-chests (GPL-3.0-or-later).
+  Portable Iron Chests tiers reuse its native screen handlers, layouts and GUI
+  textures rather than drawing their own; it is an optional runtime dependency.
+- AvaritiaNeo (无尽贪婪Neo) by Aqua3, https://modrinth.com/mod/avaritianeo
+  (CC0-1.0). The portable extreme crafting table and portable infinity chest
+  reuse its block and chest textures and open its own menus; it is an optional
+  runtime dependency.
+
+Minecraft: Java Edition is a trademark of Mojang Studios / Microsoft.
+This project is not affiliated with or endorsed by Mojang Studios.

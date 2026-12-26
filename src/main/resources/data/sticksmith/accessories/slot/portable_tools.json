@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "amount": 1,
+  "operation": "set",
+  "order": -1024,
+  "icon": "sticksmith:gui/slot/portable_tools",
+  "validators": [
+    "accessories:tag"
+  ]
+}

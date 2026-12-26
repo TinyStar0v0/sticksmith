@@ -1,0 +1,17 @@
+# Normalise line endings so a clone on any OS produces no spurious diff.
+* text=auto eol=lf
+
+*.png binary
+*.jar binary
+*.zip binary
+
+*.java text
+*.json text
+*.mcmeta text
+*.gradle text
+*.properties text
+*.md text
+
+# Windows helpers keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf

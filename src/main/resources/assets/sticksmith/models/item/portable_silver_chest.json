@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sticksmith:item/portable_silver_chest"
+  }
+}

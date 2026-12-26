@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " #",
+    "| "
+  ],
+  "key": {
+    "|": {
+      "item": "minecraft:stick"
+    },
+    "#": {
+      "item": "ironchest:copper_chest"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "sticksmith:portable_copper_chest"
+  }
+}

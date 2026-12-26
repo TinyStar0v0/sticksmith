@@ -1,0 +1,9 @@
+build/
+.gradle/
+run/
+*.log
+.idea/
+.vscode/
+
+# Third-party mod jars are not vendored; see README for what to drop in here.
+libs/*.jar

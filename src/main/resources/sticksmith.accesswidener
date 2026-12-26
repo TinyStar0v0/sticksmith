@@ -1,0 +1,8 @@
+accessWidener	v2	named
+
+accessible	field	net/minecraft/world/level/block/entity/BrewingStandBlockEntity	brewTime	I
+accessible	field	net/minecraft/world/level/block/entity/BrewingStandBlockEntity	fuel	I
+accessible	field	net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity	litTime	I
+accessible	field	net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity	litDuration	I
+accessible	field	net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity	cookingProgress	I
+accessible	field	net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity	cookingTotalTime	I

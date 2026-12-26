@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "sticksmith",
+	"version": "${version}",
+	"name": "Sticksmith",
+	"description": "A pocket workshop on a stick for Fabric 1.21.1: crafting stations, anvils, furnaces, a brewing stand and chests - each shrunk onto a stick and openable anywhere. Includes a radial tool wheel, Trinkets/Accessories slots, per-item chest storage that keeps working offline, and a grabber that reclaims placed devices with their contents. Soft-compat with Iron Chests and AvaritiaNeo. Derived from 'Crafting on a Stick' by OfekN_ (GPL-3.0-or-later).",
+	"authors": [
+		"TinyStar (Sticksmith)",
+		"OfekN_ (original Crafting on a Stick)"
+	],
+	"contact": {
+		"sources": "https://github.com/TinyStar0v0/crafting-on-a-stick-fabric"
+	},
+	"license": "GPL-3.0-or-later",
+	"icon": "assets/sticksmith/icon.png",
+	"accessWidener": "sticksmith.accesswidener",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.tinystar.craftingonastick.CoasFabric"
+		],
+		"client": [
+			"com.tinystar.craftingonastick.client.CoasFabricClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16",
+		"fabric-api": "*",
+		"minecraft": "~1.21.1",
+		"java": ">=21"
+	},
+	"suggests": {
+		"trinkets": ">=3.10.0",
+		"accessories": ">=1.1.0-beta.54+1.21.1",
+		"ironchest": ">=2.0.0",
+		"avaritia": ">=1.1.0"
+	}
+}

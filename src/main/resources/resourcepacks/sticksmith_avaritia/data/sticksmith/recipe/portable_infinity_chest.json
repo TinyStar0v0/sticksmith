@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " #",
+    "| "
+  ],
+  "key": {
+    "|": {
+      "item": "minecraft:stick"
+    },
+    "#": {
+      "item": "avaritia:infinity_chest"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "sticksmith:portable_infinity_chest"
+  }
+}
